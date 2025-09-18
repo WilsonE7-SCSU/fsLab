@@ -1,0 +1,17 @@
+Q1: When running a server, we use port 80, which requires administrator permissions.
+lab.js, however, does not use port 80. Therefore, it does not require special permissions.
+
+Q2: lab.js reads a file, converts it to readable text, and prints the contents to the console.
+
+Q3: Printing the contents to the console is handled by a callback function that is executed after the
+file is read. It takes longer to read a file than to print the "after readFile" text, so the asynchronous
+function lets the "after readFile" text print first.
+
+Q4: toString('utf8') converts the binary information making up the file into human-readable characters.
+
+Q5: The HTTP header specifies that we are sending plain text instead of the binary data.
+
+Q6: To make the server capable of sending any type of file, we can store the file extension in a variable
+and use it in a switch statement. 
+
+Q7: Like before, we can use a switch statement to handle many different file types.
